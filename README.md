@@ -60,9 +60,9 @@
 
 ### `>_ GITHUB ANALYTICS`
 
-![Stats](https://github-readme-stats.vercel.app/api?username=cryptypus&show_icons=true&theme=github_dark&hide_border=true&title_color=00D632&icon_color=00D632)
+![Stats](https://github-readme-stats-fast.vercel.app/api?username=cryptypus&show_icons=true&theme=github_dark&hide_border=true&title_color=00D632&icon_color=00D632)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=cryptypus&layout=compact&theme=github_dark&hide_border=true&title_color=00D632)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=cryptypus&layout=compact&theme=github_dark&hide_border=true&title_color=00D632)
 
 ![Streak](https://streak-stats.demolab.com?user=cryptypus&theme=dark&hide_border=true&ring=00D632&fire=00D632&currStreakLabel=00D632)
 
